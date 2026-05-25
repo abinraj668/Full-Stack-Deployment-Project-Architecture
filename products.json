@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 50000,
+    "image": "https://picsum.photos/300?random=1"
+  },
+  {
+    "id": 2,
+    "name": "Mobile Phone",
+    "price": 20000,
+    "image": "https://picsum.photos/300?random=2"
+  },
+  {
+    "id": 3,
+    "name": "Headphones",
+    "price": 3000,
+    "image": "https://picsum.photos/300?random=3"
+  },
+  {
+    "id": 4,
+    "name": "Smart Watch",
+    "price": 5000,
+    "image": "https://picsum.photos/300?random=4"
+  },
+  {
+    "id": 5,
+    "name": "Keyboard",
+    "price": 1500,
+    "image": "https://picsum.photos/300?random=5"
+  },
+  {
+    "id": 6,
+    "name": "Mouse",
+    "price": 800,
+    "image": "https://picsum.photos/300?random=6"
+  }
+]
